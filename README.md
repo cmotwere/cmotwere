@@ -38,6 +38,13 @@ A multi-agent system to support groundwater conservation decisions for the Ogall
 A Django SaaS with agentic AI that automates routine bookkeeping work for accounting firms.
 `Django` · `SaaS` · `AI Agents`
 
+### 🧩 Agent Skills
+Open-source Agent Skills (the `SKILL.md` format) for Claude Code, Codex, Cursor and other AI agents. The first, **ad-spend-review**, checks Google, Meta and Microsoft Ads campaigns against each campaign's own targets and writes a client-ready report. It has a built-in self-test and needs no extra packages.
+```bash
+npx skills add cmotwere/skills --skill ad-spend-review
+```
+[View on GitHub →](https://github.com/cmotwere/skills)
+`Python` · `Agent Skills` · `Claude Code`
 ---
 
 ## 🎯 Core Focus
@@ -57,6 +64,7 @@ A Django SaaS with agentic AI that automates routine bookkeeping work for accoun
 - 🎓 Pursuing an M.S. in Computer Information Systems & Business Analytics at West Texas A&M University
 - 🛠️ Running [Monaak Services](https://monaakservices.com), building custom software for small businesses
 - 🔬 Researching AI agents for healthcare finance and water conservation
+- 🧩 Publishing open-source Agent Skills at [cmotwere/skills](https://github.com/cmotwere/skills)
 - 🤝 Student Member, INCOSE (North Texas Chapter)
 - 💡 Open to **Software Developer** and **Data Analyst** roles
 
