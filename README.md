@@ -45,6 +45,7 @@ npx skills add cmotwere/skills --skill ad-spend-review
 ```
 [View on GitHub →](https://github.com/cmotwere/skills)
 `Python` · `Agent Skills` · `Claude Code`
+
 ---
 
 ## 🎯 Core Focus
