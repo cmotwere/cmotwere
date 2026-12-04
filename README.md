@@ -14,6 +14,14 @@ Before moving into software, I spent a decade in marketing, sales, and product d
 
 ## 🚀 Featured Projects
 
+### 🧩 Agent Skills
+Open-source Agent Skills (the `SKILL.md` format) for Claude Code, Codex, Cursor and other AI agents. The first, **ad-spend-review**, checks Google, Meta and Microsoft Ads campaigns against each campaign's own targets and writes a client-ready report. It has a built-in self-test and needs no extra packages.
+```bash
+npx skills add cmotwere/skills --skill ad-spend-review
+```
+[View on GitHub →](https://github.com/cmotwere/skills)
+`Python` · `Agent Skills` · `Claude Code`
+
 ### 📦 Mailroom Management System
 An open-source, AI-assisted package tracking platform for community housing. Presented at the WTAMU Student Research Poster Session (December 2025), with an upgraded version in March 2026.
 `Django` · `Python` · `AI`
@@ -37,14 +45,6 @@ A multi-agent system to support groundwater conservation decisions for the Ogall
 ### 📒 Bookkeeping AI
 A Django SaaS with agentic AI that automates routine bookkeeping work for accounting firms.
 `Django` · `SaaS` · `AI Agents`
-
-### 🧩 Agent Skills
-Open-source Agent Skills (the `SKILL.md` format) for Claude Code, Codex, Cursor and other AI agents. The first, **ad-spend-review**, checks Google, Meta and Microsoft Ads campaigns against each campaign's own targets and writes a client-ready report. It has a built-in self-test and needs no extra packages.
-```bash
-npx skills add cmotwere/skills --skill ad-spend-review
-```
-[View on GitHub →](https://github.com/cmotwere/skills)
-`Python` · `Agent Skills` · `Claude Code`
 
 ---
 
